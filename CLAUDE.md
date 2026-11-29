@@ -38,7 +38,7 @@ GitHub에 업로드한 후 Netlify와 연동하여 배포합니다.
 - `src/markdown.js`(marked + DOMPurify) · `src/dom.js` · `src/toast.js` — 화면 도우미
 - `public/favicon.svg` — 로고 겸 파비콘
 - 폰트: `pretendard`, `@fontsource-variable/jetbrains-mono` (npm 설치, 각 JS 진입 파일에서 import)
-- `.env.local` — `VITE_AI_PROVIDER`(openai | claude | upstage), `VITE_API_KEY`, `VITE_AI_MODEL`(선택), `VITE_FIREBASE_*`, `VITE_ADMIN_UIDS`(쉼표 구분), Git 제외 / `.env.example` — 예시
+- `.env.local` — `VITE_AI_PROVIDER`(openai | claude | upstage), `VITE_API_KEY`, `VITE_AI_MODEL`(선택), `VITE_FIREBASE_*`, `VITE_ADMIN_UIDS`(쉼표 구분), Git 제외
 
 ## API Key 주의
 
